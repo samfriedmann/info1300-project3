@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About - Apple Harvest Festival</title>
+    <link rel="stylesheet" type="text/css" href="styles/site.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <div id="top-header">
+                <!-- Source: INFO 1300 Instructor Provided Content (Kyle Harms) -->
+                <h1>
+                    <a href="index.html"><img class="logo" src="images/apple-harvest-logo.svg" alt="Apple Harvest Logo"></a>
+                </h1>
+                <button class="burger" id="main-burger-button" aria-label="Toggle navigation">
+                    <!-- Hamburger icon made of three lines -->
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+            <nav class="menu" id="main-menu">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="vendors.html">Vendors</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="main-flow">
+
+            <div class="main-content">
+
+                <h1>About</h1>
+
+                <!-- Source: INFO 1300 Instructor Provided Content (Kyle Harms) -->
+                <p>
+                    The Apple Harvest Festival is an annual festival marks the beginning of the fall harvest season, and features local apples and the Finger Lakes food, craft, and entertainment community! The weekend's happenings gives Ithaca residents, students, and visitors an opportunity to interact with small businesses and creators in the area. Welcome fall with us by visiting one of Ithaca's most famous events!
+                </p>
+
+                <p>Discover events, vendors, and all the fun things you can experience this year!</p>
+
+                <h2>Festival Map</h2>
+
+                <button class="normal-button" id="show-map">Click to Enlarge Map</button>
+
+                <!-- Source: INFO 1300 Instructor Provided Content (Kyle Harms) -->
+                <img class="image" src="images/apple-harvest-map.svg" alt="Map of the Apple Harvest">
+
+                <div id="map-overlay" class="hidden">
+                    <div id="map-container">
+                        <button id="close-map" title="Close map">&#10005;</button>
+                        <img class="map" id="big-map" src="images/apple-harvest-map.svg" alt="Map of the Apple Harvest">
+                    </div>
+                </div>
+
+
+                <h2>Directions & Parking</h2>
+
+                <!-- Source: INFO 1300 Instructor Provided Content (Kyle Harms) -->
+                <p>Tompkins Consolidated Area Transit (TCAT) offers public bus transportation from all over the county. One-way fares are $1.50 per adult. Cornell University students can ride without a fare on weekends and after 6pm with their student ID card. To learn more about fares, <a href="https://tcatbus.com/fare-pass-options">click here</a>.</p>
+
+                <!-- Source: INFO 1300 Instructor Provided Content (Kyle Harms) -->
+                <p>Residents and visitors can park in the Seneca, and Cayuga Street garages and walk to anywhere in Downtown Ithaca. Please note the Green Garage is closed for construction.</p>
+
+                <p>Garage parking is $1.00 per hour in the garages. On-street parking is $1.50 per hour during the week until 6pm.</p>
+
+                <!-- This is a dead link, but it is used because the instructor provided it. -->
+                <p>For additional downtown parking, <a href="https://www.cityofithaca.org/705/Parking-Information">click here</a>.
+                </p>
+
+            </div>
+
+            <aside class="highlights">
+                <!-- Source: INFO 1300 Instructor Provided Content (Kyle Harms) -->
+                <div class="card">
+                    <h2>
+                        Festival Hours
+                    </h2>
+                    <p>Friday, September 27: 12pm - 6pm</p>
+                    <p>Saturday, September 28: 10am - 6pm</p>
+                    <p>Sunday, September 29: 10am - 6pm</p>
+                </div>
+
+                <div class="card">
+
+                    <h2>Fun Festival History Fact</h2>
+
+                    <p>The Ithaca Apple Harvest Festival has hosted apples, baked goods, family entertainment, games, prizes, live entertainment and more since 1982!</p>
+
+                </div>
+            </aside>
+
+        </main>
+
+        <footer>
+            <div class="social">
+                <p>Follow us on <a href="https://www.facebook.com/downtownithaca">Facebook</a> | <a href="https://www.instagram.com/downtownithaca">Instagram</a></p>
+            </div>
+            <p>Made with 🧡 in Ithaca, New York.</p>
+            <p>Copyright &copy; 2024 Apple Harvest Festival. All rights reserved.</p>
+        </footer>
+
+
+    </div>
+    <script src="scripts/jquery-3.7.1.js"></script>
+
+    <script src="scripts/hamburger.js"></script>
+    <script src="scripts/expandmap.js"></script>
+</body>
+
+</html>
